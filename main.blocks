@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_gesture_event" id="P,Kl?`iN`hIFaw#+(x^V" x="0" y="0"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_leds" id="w(#RXpPy$F@$4?rUHytk"><field name="LEDS">`
+        . . # # . 
+        . # . . . 
+        # # # # # 
+        . # . . . 
+        . . # # .
+        `</field></block></statement></block></xml>
